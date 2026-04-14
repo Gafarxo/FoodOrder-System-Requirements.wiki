@@ -1,8 +1,6 @@
 Welcome to the FoodOrder-System-Requirements wiki!
 # Requirements Specification
 
-# Requirements Specification
-
 ## Functional Requirements (FR)
 
 - FR01: The system shall allow users to create an account and log in
